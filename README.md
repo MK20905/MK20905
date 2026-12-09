@@ -1,18 +1,18 @@
-# Hi, I'm Khang Do Minh Le 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&pause=1000&color=2E8B57&center=true&vCenter=true&width=900&lines=Applied+Data+Science+%40+Penn+State;Machine+Learning+%7C+Computer+Vision+%7C+Bioinformatics;Financial+Analytics+%7C+Predictive+Modeling;Python+%7C+SQL+%7C+PyTorch+%7C+Power+BI" alt="Typing SVG" />
-</p>
+# Khang Do Minh Le
 
-<p align="center">
-  <a href="https://github.com/MK20905">
-    <img src="https://img.shields.io/badge/GitHub-MK20905-181717?style=for-the-badge&logo=github" />
-  </a>
+**Applied Data Science @ Penn State University**  
+Machine Learning · Quantitative Finance · Applied AI · Data Analytics
+
+<p align="left">
   <a href="https://linkedin.com/in/khang-le-643b5a26b">
-    <img src="https://img.shields.io/badge/LinkedIn-Khang%20Le-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
   </a>
   <a href="mailto:minhkhangvmc@gmail.com">
-    <img src="https://img.shields.io/badge/Email-minhkhangvmc%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/MK20905">
+    <img src="https://img.shields.io/badge/GitHub-MK20905-181717?style=flat-square&logo=github" />
   </a>
 </p>
 
@@ -20,212 +20,184 @@
 
 ## About Me
 
-I am an **Applied Data Science student at The Pennsylvania State University** focused on building data-driven solutions through **machine learning, predictive modeling, computer vision, and analytics**.
+I am an Applied Data Science student at The Pennsylvania State University with interests in machine learning, quantitative finance, and computational research.
 
-My projects span scientific machine learning, multimodal deepfake detection, computer vision, financial analytics, housing price prediction, and full-stack development. I am particularly interested in applying quantitative and computational methods to problems in **finance, technology, biology, and business decision-making**.
+I enjoy working on problems where data is complex, uncertainty matters, and the quality of a decision depends on more than a model's accuracy. My experience spans financial market modeling, scientific machine learning, computer vision, interactive visualization, and data engineering.
 
-I enjoy working across the full data science workflow — from data collection and preprocessing to modeling, evaluation, visualization, and deployment.
+Through academic research, industry experience, and collaborative projects, I have developed an interest in connecting mathematical foundations with practical computational solutions.
 
-* 🎓 **Applied Data Science** — The Pennsylvania State University
-* 🤖 Machine Learning, Deep Learning & Predictive Modeling
-* 👁️ Computer Vision & Multimodal AI
-* 🧬 Bioinformatics & Scientific Machine Learning
-* 📈 Financial & Business Analytics
-* ☁️ Data Engineering & Cloud Workflows
-* 💻 Full-Stack Data Applications
+**Current interests:** Quantitative Finance, Financial Machine Learning, Predictive Modeling, Applied AI, and Scientific Computing.
+
+---
+
+## Experience & Research
+
+### PPG Industries | Data Science Internship
+
+- Developed Python-based workflows for processing, cleaning, and transforming large-scale document datasets.
+- Investigated data inconsistencies and supported data quality improvements for downstream analytical workflows.
+- Gained experience applying data science in an industry environment.
+
+### NSF-NCEMS | Undergraduate Research
+
+- Conducted computational research comparing protein structure predictions from AlphaFold2 and ESMFold.
+- Investigated structural similarity, prediction confidence, and model reliability using computational evaluation metrics.
+- Developed reproducible scientific data analysis workflows.
+
+### Penn State University | Learning Assistant & Project Mentor
+
+- Supported undergraduate students in programming and data science coursework.
+- Mentored student teams developing database-driven applications.
+- Provided technical guidance, project feedback, and support throughout collaborative development.
+
+---
+
+## Featured Projects
+
+### 01. Hard to Trade — Predicting Trading Execution Difficulty
+
+**Quantitative Finance | Financial Machine Learning | Market Microstructure**
+
+A collaborative research project investigating whether trading execution difficulty can be predicted from historical market behavior.
+
+Inspired by research on parking difficulty estimation, this project translates a similar prediction framework into financial markets, where liquidity, bid-ask spreads, and execution costs vary throughout the trading day.
+
+**Key contributions and methodology:**
+
+- Processed historical trade and quote data using the Alpaca API.
+- Developed a data pipeline for cleaning market data and constructing execution-related features.
+- Classified trading intervals into Easy, Medium, and Hard execution difficulty.
+- Evaluated models using chronological data splits and cross-sector generalization.
+- Explored reward-aware classification to account for the economic consequences of prediction errors.
+
+**Key finding:** Higher classification accuracy does not necessarily translate into better economic outcomes. Incorporating execution-related costs into model evaluation can produce more useful trading decisions.
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Alpaca API, Parquet
+
+[View Project Repository](https://github.com/AndrewEross/HardToTrade)
+
+---
+
+### 02. Why Is My Flight Late? — Interactive Flight Delay Analytics
+
+**Data Visualization | Exploratory Data Analysis | Large-Scale Data Processing**
+
+An interactive visualization system designed to help travelers understand when, where, and why flight delays occur across the United States.
+
+Developed collaboratively using more than **5.3 million flight records** from the 2015 U.S. domestic flight dataset.
+
+**Key features:**
+
+- Interactive geographic visualization of airport delay patterns.
+- Hour-of-week heatmap for identifying high-risk travel periods.
+- Streamgraph showing how different delay causes change over time.
+- Comparative analysis across airports.
+- Coordinated visualizations that update based on user selections.
+
+The project transforms large-scale transportation data into an accessible analytical tool, allowing users to explore relationships between airports, departure times, and delay causes.
+
+**Technologies:** Python, Pandas, D3.js, JavaScript, Tableau, HTML/CSS, GitHub Pages
+
+[View Project Repository](https://github.com/MK20905/flight-delay) · [Live Interactive Dashboard](https://mk20905.github.io/flight-delay/web/)
+
+---
+
+### 03. AlphaFold2 vs ESMFold — Protein Structure Benchmarking
+
+**Scientific Machine Learning | Bioinformatics | Computational Research**
+
+A computational benchmarking pipeline comparing protein structure predictions generated by AlphaFold2 and ESMFold.
+
+Evaluated prediction quality using structural and confidence-based metrics, including:
+
+- Predicted Local Distance Difference Test (pLDDT)
+- Root Mean Square Deviation (RMSD)
+- Solvent-Accessible Surface Area (SASA)
+- Protein contact overlap and structural clash analysis
+
+The project investigates how different protein structure prediction models perform across proteins with varying structural characteristics.
+
+**Technologies:** Python, MDAnalysis, FreeSASA, Pandas, NumPy
+
+[View Project Repository](https://github.com/MK20905/Alphafold2-vs-ESMFold)
+
+---
+
+### 04. Multimodal Deepfake Detection
+
+**Deep Learning | Computer Vision | Multimodal AI**
+
+Developed a deepfake detection pipeline integrating visual and audio information for classification.
+
+Combined video-derived features with CNN-based audio representations to investigate how multimodal feature fusion can improve detection performance and model robustness.
+
+**Technologies:** Python, PyTorch, CNNs, Computer Vision, Audio Processing
+
+[View Project Repository](https://github.com/MK20905/Video-detection)
+
+---
+
+## Additional Projects
+
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| [Stock Analysis & Screener](https://github.com/MK20905/Khang-Le-Project-Stock) | Financial data processing, stock screening, and quantitative market analysis. | Python, Pandas, Financial Analytics |
+| [Housing Price Prediction](https://github.com/MK20905/Housing-Price-Prediction) | End-to-end regression pipeline for estimating residential property values. | Python, Scikit-learn, Regression |
+| [Computer Vision Object Detection](https://github.com/MK20905/Leaf-detect) | Image preprocessing, object detection, classification, and model evaluation. | Python, YOLO, Computer Vision |
+| [Resume Review Web Application](https://github.com/MK20905/Resume-Review-Web) | Full-stack career development platform for resume review and career resources. | React, Node.js, Express, MongoDB |
+| [Advanced Machine Learning](https://github.com/MK20905/ML-Advanced) | Machine learning experiments covering feature engineering, model selection, hyperparameter tuning, and evaluation. | Python, Scikit-learn, Jupyter |
 
 ---
 
 ## Technical Skills
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,html,css,react,nodejs,express,mongodb,mysql,postgres,git,github,aws,vscode" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,r,java,js,pytorch,sklearn,postgres,mysql,mongodb,aws,react,nodejs,git,github&perline=14" />
 </p>
 
-**Languages:** Python, SQL, Java, JavaScript, R, Haskell, Prolog, HTML/CSS
-**Machine Learning:** PyTorch, Scikit-learn, CNNs, CatBoost, YOLOv8, Pandas, NumPy
-**Data & Databases:** MySQL, PostgreSQL, MongoDB, BigQuery, Oracle, AWS Redshift
-**Cloud & ML Platforms:** AWS, SageMaker
-**Analytics & Visualization:** Power BI, Tableau, Excel, Matplotlib, Seaborn
-**Development:** React, Node.js, Express.js, Git, GitHub, Jupyter Notebook, VS Code
+| Category | Technologies |
+| :--- | :--- |
+| **Programming** | Python, SQL, R, Java, JavaScript, Haskell, Prolog |
+| **Machine Learning** | PyTorch, Scikit-learn, CatBoost, CNNs, YOLOv8 |
+| **Quantitative Methods** | Probability, Statistics, Linear Algebra, Regression, Time-Series Analysis, Model Evaluation |
+| **Data Engineering** | Pandas, NumPy, Data Cleaning, Feature Engineering, ETL, Parquet |
+| **Databases** | PostgreSQL, MySQL, MongoDB, BigQuery, Oracle, AWS Redshift |
+| **Visualization** | D3.js, Tableau, Power BI, Matplotlib, Seaborn, Excel |
+| **Cloud & Development** | AWS, SageMaker, React, Node.js, Express.js, Git, GitHub |
 
 ---
 
-# Featured Projects
+## Research & Professional Interests
 
-## 🧬 AlphaFold2 vs ESMFold Benchmark
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bioinformatics-2E8B57?style=flat-square" />
-  <img src="https://img.shields.io/badge/MDAnalysis-6A5ACD?style=flat-square" />
-  <img src="https://img.shields.io/badge/FreeSASA-008080?style=flat-square" />
-</p>
-
-Built a benchmarking pipeline to compare **AlphaFold2 and ESMFold protein structure predictions** using multiple structural and confidence-based evaluation metrics.
-
-Analyzed model performance through **pLDDT confidence scores, RMSD, solvent-accessible surface area (SASA), contact overlap, protein length, and structural clash analysis** to evaluate prediction quality across proteins.
-
-**Repository:** [AlphaFold2-vs-ESMFold](https://github.com/MK20905/Alphafold2-vs-ESMFold)
+- **Quantitative Finance:** Market microstructure, liquidity, execution costs, and financial risk modeling.
+- **Machine Learning:** Predictive modeling, deep learning, model generalization, and cost-sensitive evaluation.
+- **Scientific Computing:** Computational research, bioinformatics, and scientific model benchmarking.
+- **Data Engineering:** Scalable data processing, reproducible pipelines, and analytical systems.
+- **Applied AI:** Building reliable machine learning systems that address practical problems.
 
 ---
 
-## 🎭 Multimodal Deepfake Detection
+## Education
 
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Computer%20Vision-4682B4?style=flat-square" />
-  <img src="https://img.shields.io/badge/CNNs-FF6F00?style=flat-square" />
-  <img src="https://img.shields.io/badge/Multimodal%20AI-8A2BE2?style=flat-square" />
-</p>
+**The Pennsylvania State University**
 
-Developed a **multimodal deepfake detection pipeline** that integrates visual and audio information for classification.
+Applied Data Science — Bachelor's Degree
 
-Combined video-derived features with CNN-based audio representations to explore how multimodal feature fusion can improve deepfake detection and model robustness.
+Business Certificate
 
-**Repository:** [Video-detection](https://github.com/MK20905/Video-detection)
+Relevant coursework: Machine Learning, Data Mining, Probability, Statistics, Linear Algebra, Multivariable Calculus, Database Systems, and Data Visualization.
 
 ---
 
-## 🏠 Housing Price Prediction
+## Connect
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-4B0082?style=flat-square" />
-  <img src="https://img.shields.io/badge/Predictive%20Modeling-2E8B57?style=flat-square" />
-  <img src="https://img.shields.io/badge/Data%20Analytics-1E90FF?style=flat-square" />
-</p>
+- **LinkedIn:** [Khang Do Minh Le](https://linkedin.com/in/khang-le-643b5a26b)
+- **Email:** [minhkhangvmc@gmail.com](mailto:minhkhangvmc@gmail.com)
+- **University Email:** [kpl5625@psu.edu](mailto:kpl5625@psu.edu)
+- **GitHub:** [MK20905](https://github.com/MK20905)
 
-Built a **machine learning pipeline for residential housing price prediction**, applying data preprocessing, feature analysis, model training, and regression evaluation to estimate property values.
-
-The project demonstrates an end-to-end predictive modeling workflow and the application of machine learning to a practical real-estate analytics problem.
-
-**Repository:** [Housing-Price-Prediction](https://github.com/MK20905/Housing-Price-Prediction)
+Open to opportunities in Data Science, Machine Learning, Quantitative Finance, Applied AI, and Computational Research.
 
 ---
 
-## 👁️ Computer Vision Object Detection
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Object%20Detection-228B22?style=flat-square" />
-  <img src="https://img.shields.io/badge/Image%20Processing-DC143C?style=flat-square" />
-</p>
-
-Developed a computer vision pipeline for **object detection and classification from image data**, covering image preprocessing, model training, inference, and performance evaluation.
-
-**Repository:** [Leaf-detect](https://github.com/MK20905/Leaf-detect)
-
----
-
-## 📈 Stock Analysis & Screener
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Finance-006400?style=flat-square" />
-  <img src="https://img.shields.io/badge/Data%20Analytics-1E90FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-</p>
-
-Developed a Python-based **financial analytics and stock screening workflow** focused on processing market data, evaluating securities, and supporting quantitative investment research.
-
-The project reflects my interest in combining **data science, financial markets, and quantitative analysis**.
-
-**Repository:** [Khang-Le-Project-Stock](https://github.com/MK20905/Khang-Le-Project-Stock)
-
----
-
-## 💼 Resume Review Web Application
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-</p>
-
-Built a **full-stack career development platform** that helps users review resumes, explore career resources, and discover internship opportunities.
-
-Designed the application using a **React frontend with a Node.js/Express backend and MongoDB**, demonstrating experience beyond modeling in application development and data-driven product design.
-
-**Repository:** [Resume-Review-Web](https://github.com/MK20905/Resume-Review-Web)
-
----
-
-## 🧠 Advanced Machine Learning
-
-<p>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-4B0082?style=flat-square" />
-</p>
-
-A collection of machine learning experiments covering **data preprocessing, feature engineering, supervised learning, model selection, hyperparameter tuning, and performance evaluation**.
-
-**Repository:** [ML-Advanced](https://github.com/MK20905/ML-Advanced)
-
----
-
-## Areas of Interest
-
-```text
-Machine Learning        ████████████████████
-Data Science            ████████████████████
-Predictive Modeling     ███████████████████░
-Financial Analytics     ██████████████████░░
-Computer Vision         ██████████████████░░
-Bioinformatics          █████████████████░░░
-Data Engineering        ████████████████░░░░
-```
-
-My current focus is on:
-
-* Developing stronger **machine learning and model evaluation workflows**
-* Applying data science to **finance and quantitative decision-making**
-* Building production-oriented **AI and analytics applications**
-* Expanding my knowledge of **cloud computing and model deployment**
-* Exploring applications of ML in **scientific computing and bioinformatics**
-
----
-
-## Portfolio Overview
-
-| Area                      | Project                       | Focus                              |
-| ------------------------- | ----------------------------- | ---------------------------------- |
-| 🧬 Scientific ML          | AlphaFold2 vs ESMFold         | Protein structure benchmarking     |
-| 🎭 Deep Learning          | Multimodal Deepfake Detection | Audio + visual AI                  |
-| 🏠 Predictive Modeling    | Housing Price Prediction      | Regression & real-estate analytics |
-| 👁️ Computer Vision       | Object Detection              | Image detection & classification   |
-| 📈 Quantitative Analytics | Stock Analysis & Screener     | Financial data analysis            |
-| 💼 Full-Stack Development | Resume Review Web App         | React, Express & MongoDB           |
-| 🧠 Machine Learning       | Advanced ML Projects          | Modeling & evaluation              |
-
----
-
-## Current Focus
-
-I am currently expanding my portfolio in **machine learning, quantitative analytics, and applied AI**, with an emphasis on building projects that demonstrate both strong technical foundations and practical impact.
-
-I am particularly interested in opportunities involving:
-
-**Data Science • Machine Learning • Quantitative Analytics • AI • Financial Technology**
-
----
-
-## Connect With Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/khang-le-643b5a26b">
-    <img src="https://img.shields.io/badge/LinkedIn-Khang%20Le-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:kpl5625@psu.edu">
-    <img src="https://img.shields.io/badge/Email-kpl5625%40psu.edu-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/MK20905">
-    <img src="https://img.shields.io/badge/GitHub-MK20905-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
-<p align="center">
-  <b>Open to opportunities in Data Science, Machine Learning, AI, and Quantitative Analytics.</b>
-</p>
+*I am interested in understanding not only how well a model performs, but when and why its predictions are useful.*
